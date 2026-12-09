@@ -1,20 +1,20 @@
 {
-  "name": "pysbd",
-  "package": "pysbd",
-  "version": "1.0.0",
-  "title": "مكتبة pysbd — مكتبة benchmarks للغة APL للغة APL",
-  "description": "مكتبة benchmarks للغة APL. كلمات عربية للغة APL تلف حزمة benchmarks.",
-  "entry": "pysbd_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pysbd"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pysbd"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pysbd"
+ "name": "pysbd",
+ "package": "pysbd",
+ "version": "1.0.0",
+ "title": "مكتبة pysbd للغة APL",
+ "description": "مكتبة benchmarks للغة APL. كلمات عربية للغة APL تلف حزمة benchmarks.",
+ "entry": "pysbd_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pysbd"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pysbd"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pysbd"
 }
